@@ -1,0 +1,327 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  transition: 0.3s;
+}
+
+/* =========================
+   THEME 1 - DEFAULT
+========================= */
+
+body {
+  background: #3a4764;
+  color: white;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 540px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.calculator-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.calculator-header h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.theme-control {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.theme-control > span {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.theme-selector {
+  position: relative;
+  width: 75px;
+}
+
+.theme-numbers {
+  display: flex;
+  justify-content: space-around;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+#theme-switch {
+  width: 75px;
+  height: 25px;
+  cursor: pointer;
+  accent-color: #d03f2f;
+}
+
+/* =========================
+   DISPLAY
+========================= */
+
+.display {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+#display {
+  width: 100%;
+  height: 130px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background: #182034;
+  color: white;
+  text-align: right;
+  padding: 20px;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+/* =========================
+   KEYPAD
+========================= */
+
+.keypad {
+  background: #232c43;
+  padding: 25px;
+  border-radius: 10px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.key {
+  height: 60px;
+  border: none;
+  border-radius: 8px;
+
+  background: #eae3dc;
+  color: #444b5a;
+
+  font-size: 28px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 0 #b4a597;
+
+  transition: 0.1s;
+}
+
+.key:hover {
+  filter: brightness(1.15);
+}
+
+.key:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #b4a597;
+}
+
+/* DEL */
+
+.delete {
+  background: #637097;
+  color: white;
+  font-size: 20px;
+  box-shadow: 0 4px 0 #404e72;
+}
+
+/* Operators */
+
+.operator {
+  background: #eae3dc;
+}
+
+/* RESET */
+
+.reset {
+  grid-column: span 2;
+
+  background: #637097;
+  color: white;
+
+  font-size: 20px;
+
+  box-shadow: 0 4px 0 #404e72;
+}
+
+/* EQUALS */
+
+.equals {
+  grid-column: span 2;
+
+  background: #d03f2f;
+  color: white;
+
+  font-size: 20px;
+
+  box-shadow: 0 4px 0 #93261a;
+}
+
+/* =========================
+   THEME 2
+========================= */
+
+body.theme-2 {
+  background: #e6e6e6;
+  color: #35352c;
+}
+
+body.theme-2 #display {
+  background: #eeeeee;
+  color: #35352c;
+}
+
+body.theme-2 .keypad {
+  background: #d1cccc;
+}
+
+body.theme-2 .key {
+  background: #e5e4e0;
+  color: #35352c;
+  box-shadow: 0 4px 0 #a69d91;
+}
+
+body.theme-2 .delete,
+body.theme-2 .reset {
+  background: #377f86;
+  color: white;
+  box-shadow: 0 4px 0 #1b5f65;
+}
+
+body.theme-2 .equals {
+  background: #ca5502;
+  color: white;
+  box-shadow: 0 4px 0 #893901;
+}
+
+/* =========================
+   THEME 3
+========================= */
+
+body.theme-3 {
+  background: #160628;
+  color: #ffe53d;
+}
+
+body.theme-3 #display {
+  background: #1d0934;
+  color: #ffe53d;
+}
+
+body.theme-3 .keypad {
+  background: #1d0934;
+}
+
+body.theme-3 .key {
+  background: #341c4f;
+  color: #ffe53d;
+  box-shadow: 0 4px 0 #871c9c;
+}
+
+body.theme-3 .delete,
+body.theme-3 .reset {
+  background: #58077d;
+  color: white;
+  box-shadow: 0 4px 0 #bc15f4;
+}
+
+body.theme-3 .equals {
+  background: #00e0d1;
+  color: #1b2428;
+  box-shadow: 0 4px 0 #6cf9f2;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  body {
+    padding: 20px;
+  }
+
+  .calculator {
+    max-width: 100%;
+  }
+
+  .calculator-header {
+    margin-bottom: 20px;
+  }
+
+  #display {
+    height: 90px;
+    font-size: 36px;
+  }
+
+  .keypad {
+    padding: 20px;
+    gap: 14px;
+  }
+
+  .key {
+    height: 55px;
+    font-size: 24px;
+  }
+
+  .delete,
+  .reset,
+  .equals {
+    font-size: 16px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 380px) {
+
+  body {
+    padding: 15px;
+  }
+
+  .keypad {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .key {
+    height: 50px;
+    font-size: 21px;
+  }
+
+  #display {
+    font-size: 30px;
+  }
+}
